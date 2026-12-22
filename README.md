@@ -19,7 +19,7 @@ Welcome to my GitHub! 🎉 I'm an **NLP researcher** passionate about advancing 
 ###  **What I Work On**
 -  **Research**: Low-resource NLP, sentiment analysis, hate speech detection, emotion analysis, LLM, and LLM evaluation from the lense of cultures.  
 -  **Projects**:  
-    - **[Bridge](https://github.com/emotion-analysis-project/SemEval2025-Task11)**: Bridging the Gap in Text-Based Emotion Detection.   
+    - **[Bridge](https://brighter-dataset.github.io)**: Bridging the Gap in Text-Based Emotion Detection.   
     - **[AfriHate](https://github.com/AfriHate/AfriHate)**: Hate and abusive language classification in African languages. 
     - **[AfriSenti](https://github.com/afrisenti-semeval/afrisent-semeval-2023)**: Sentiment Analysis for African languages.  
     - **[NaijaSenti](https://github.com/hausanlp/NaijaSenti)**: Sentiment analysis for Nigerian languages. 
